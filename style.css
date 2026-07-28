@@ -1,0 +1,213 @@
+/* ---------------------------------------------
+   Tokens
+--------------------------------------------- */
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.35);
+  --glass-bg-strong: rgba(255, 255, 255, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.6);
+  --glass-shadow: rgba(31, 41, 55, 0.12);
+  --ink: #1f2430;
+  --ink-soft: rgba(31, 36, 48, 0.65);
+  --accent: #6f8cff;
+  --accent-soft: rgba(111, 140, 255, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* ---------------------------------------------
+   Demo backdrop (only here so the glass has
+   something to refract — delete freely)
+--------------------------------------------- */
+.demo-bg {
+  min-height: 160vh;
+  padding-top: 140px;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(111, 140, 255, 0.35), transparent 45%),
+    radial-gradient(circle at 85% 10%, rgba(255, 158, 214, 0.3), transparent 40%),
+    radial-gradient(circle at 50% 80%, rgba(120, 255, 214, 0.25), transparent 45%),
+    linear-gradient(160deg, #eef1ff 0%, #f7f5ff 40%, #eafcf6 100%);
+  display: flex;
+  justify-content: center;
+}
+
+.demo-copy {
+  text-align: center;
+  color: var(--ink);
+  max-width: 32rem;
+}
+
+.demo-copy h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.demo-copy p {
+  color: var(--ink-soft);
+}
+
+/* ---------------------------------------------
+   Floating shell
+--------------------------------------------- */
+.glass-navbar {
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(92%, 900px);
+  padding: 0;
+  border-radius: 999px;
+  z-index: 1030;
+}
+
+.glass-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.55rem 1.4rem;
+  border-radius: 999px;
+
+  /* crystal glass surface */
+  background: linear-gradient(135deg, var(--glass-bg-strong), var(--glass-bg));
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    0 8px 24px var(--glass-shadow),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.glass-brand {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+/* ---------------------------------------------
+   Nav items — right aligned via justify-content-end
+--------------------------------------------- */
+.navbar-nav {
+  align-items: center;
+}
+
+.glass-link {
+  position: relative;
+  color: var(--ink-soft) !important;
+  font-weight: 500;
+  font-size: 0.92rem;
+  padding: 0.45rem 1rem !important;
+  border-radius: 999px;
+  isolation: isolate;
+  overflow: hidden;
+  transition:
+    color 0.25s ease,
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* the magnified glass lens that appears on hover */
+.glass-link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.25));
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow:
+    0 6px 16px var(--accent-soft),
+    inset 0 1px 1px rgba(255, 255, 255, 0.9);
+  opacity: 0;
+  transform: scale(0.6);
+  transition:
+    opacity 0.25s ease,
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* faint sheen that sweeps across the lens, selling the "glass" read */
+.glass-link::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -60%;
+  width: 40%;
+  height: 200%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.9), transparent);
+  transform: rotate(20deg) translateX(-120%);
+  transition: transform 0.6s ease;
+  z-index: -1;
+}
+
+.glass-link:hover,
+.glass-link:focus-visible {
+  color: var(--ink) !important;
+  transform: scale(1.14);
+}
+
+.glass-link:hover::before,
+.glass-link:focus-visible::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.glass-link:hover::after,
+.glass-link:focus-visible::after {
+  transform: rotate(20deg) translateX(220%);
+}
+
+.glass-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ---------------------------------------------
+   Mobile toggler, styled to match the glass language
+--------------------------------------------- */
+.glass-toggler {
+  border: none;
+  background: transparent;
+  padding: 0.4rem;
+  display: none;
+}
+
+.toggler-bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+  margin: 4px 0;
+  background: var(--ink);
+  border-radius: 2px;
+}
+
+@media (max-width: 767.98px) {
+  .glass-toggler {
+    display: block;
+  }
+
+  .navbar-collapse {
+    margin-top: 0.75rem;
+    padding: 0.5rem 0.25rem 0.25rem;
+  }
+
+  .navbar-nav {
+    align-items: stretch;
+  }
+
+  .glass-link {
+    text-align: center;
+  }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .glass-link,
+  .glass-link::before,
+  .glass-link::after {
+    transition: none;
+  }
+}
