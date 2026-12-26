@@ -7,6 +7,10 @@
 **Self-hosted LLM notebooks for Google Colab GPUs** — pick a notebook, hit *Open in Colab*, run all cells,
 and get a private, OpenAI-compatible API with a Web Chat UI served over a secure HTTPS tunnel.
 
+Learn how to run the **Qwen3.8-27B Vision** and **Qwen4-35B-A3B OBLITERATED** large language models on
+**Google Colab** for free — no local GPU and no installation required. These ready-to-run Jupyter notebooks
+serve Qwen models from a Colab GPU runtime (G4, H100, A100, or L4) behind an OpenAI-compatible API.
+
 [![Google Colab](https://img.shields.io/badge/Google%20Colab-Ready-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 [![Notebooks](https://img.shields.io/badge/Notebooks-2-6C3CE9?style=for-the-badge&logo=jupyter&logoColor=white)](#-notebooks)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -83,6 +87,52 @@ Colab_Notebooks/
 │   └── Qwen4_35B_OBLITERATED_Colab_Hoster.ipynb  # Qwen4-35B-A3B hoster
 └── README.md
 ```
+
+---
+
+## ❓ Frequently asked questions
+
+<details>
+<summary><b>Can I run Qwen on Google Colab without a local GPU?</b></summary>
+
+Yes. Open either notebook in Google Colab, select a GPU runtime, and run all cells. The model runs entirely on Colab's GPU — your own computer only needs a browser.
+
+</details>
+
+<details>
+<summary><b>Which Colab GPU do I need for Qwen4-35B-A3B OBLITERATED?</b></summary>
+
+G4 (96 GB) or H100 (80 GB) give the best experience, while A100 (80 GB / 40 GB) and L4 (24 GB) also work. The notebook detects your GPU automatically and downloads only the matching model artifact (Q4_K_M, Q8_0, or BF16), so you never download more than your GPU can use.
+
+</details>
+
+<details>
+<summary><b>Which notebook should I choose — Qwen4 or Qwen3.8 Vision?</b></summary>
+
+Choose **Qwen4-35B-A3B-OBLITERATED** for fast text generation and coding. Choose **Qwen3.8-27B Vision** if you need image or video understanding in addition to text (multimodal chat).
+
+</details>
+
+<details>
+<summary><b>Do I need to install anything before running these notebooks?</b></summary>
+
+No. There is nothing to install locally — no Docker, no drivers, no setup. Click *Open in Colab*, set the GPU runtime, and run all cells. The notebook handles the rest.
+
+</details>
+
+<details>
+<summary><b>Is the hosted API OpenAI-compatible? Can tools like Claude Code connect?</b></summary>
+
+Yes. Every notebook serves OpenAI-compatible endpoints (`/v1/chat/completions`, `/v1/completions`, `/v1/models`) plus the Anthropic Messages API (`/v1/messages`), so existing chat clients and coding tools can connect to your Colab-hosted model over its secure HTTPS URL.
+
+</details>
+
+<details>
+<summary><b>How do I keep my API key safe?</b></summary>
+
+Add secrets in Colab's Secrets panel (🔑 key icon in the left sidebar) — for example `QWEN_API_KEY`. The notebooks read secrets from there and never write keys into notebook outputs; if you set none, a strong API key is generated automatically for the session.
+
+</details>
 
 ---
 
