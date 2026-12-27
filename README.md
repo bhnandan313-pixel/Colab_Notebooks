@@ -29,13 +29,16 @@ Run the **Qwen3.8-27B Vision**, **Qwen4-35B-A3B**, **Qwen4-35B-A3B-OBLITERATED**
 
 > **Just click the Colab or Kaggle icon next to the model you want** 👇
 
-| Model | Notebook | Open it | Best for |
+| Model | Notebook | Open in Colab / Kaggle | Best for |
 |---|---|---|---|
-| **Qwen4-35B-A3B-OBLITERATED** | [`notebooks/Qwen4_35B_OBLITERATED_Colab_Hoster.ipynb`](notebooks/Qwen4_35B_OBLITERATED_Colab_Hoster.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bhnandan313-pixel/Colab_Notebooks/blob/main/notebooks/Qwen4_35B_OBLITERATED_Colab_Hoster.ipynb) | Fast text generation, coding & Claude Code via the Anthropic Messages API |
-| **Qwen4-35B-A3B** (official) | [`∞_Qwen4_35B_A3B_Colab_Hoster.ipynb`](%E2%88%9E_Qwen4_35B_A3B_Colab_Hoster.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bhnandan313-pixel/Colab_Notebooks/blob/main/%E2%88%9E_Qwen4_35B_A3B_Colab_Hoster.ipynb) | Official 35B MoE (3B active) with native vision, MTP & 1M context |
-| **Qwen3.8-27B Vision** | [`∞_Qwen3_8_27_B__{vision}__model.ipynb`](%E2%88%9E_Qwen3_8_27_B__%7Bvision%7D__model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bhnandan313-pixel/Colab_Notebooks/blob/main/%E2%88%9E_Qwen3_8_27_B__%7Bvision%7D__model.ipynb) | Image & video understanding, multimodal chat (262K native / 1M YaRN context) |
-| **Muse-Glimmer-1.5-30B** | [`∞_Muse_Glimmer_1_5_30B__model.ipynb`](%E2%88%9E_Muse_Glimmer_1_5_30B__model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bhnandan313-pixel/Colab_Notebooks/blob/main/%E2%88%9E_Muse_Glimmer_1_5_30B__model.ipynb) | 30B dense multimodal model (image & video perception encoder) |
-| **Muse-Glimmer-1.5-30B-Uncensored** | [`∞_muse-glimmer-1-5-30b-uncensored-turnkey-kaggle.ipynb`](%E2%88%9E_muse-glimmer-1-5-30b-uncensored-turnkey-kaggle.ipynb) | [![Open on Kaggle](https://img.shields.io/badge/Open%20on-Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://github.com/bhnandan313-pixel/Colab_Notebooks/blob/main/%E2%88%9E_muse-glimmer-1-5-30b-uncensored-turnkey-kaggle.ipynb) | Free Kaggle GPU hosting — T4 x2 / P100, OpenAI API + Web Chat UI |
+| **Qwen4-35B-A3B-OBLITERATED** | [`notebooks/Qwen4_35B_OBLITERATED_Colab_Hoster.ipynb`](notebooks/Qwen4_35B_OBLITERATED_Colab_Hoster.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bhnandan313-pixel/Colab_Notebooks/blob/main/notebooks/Qwen4_35B_OBLITERATED_Colab_Hoster.ipynb) [![Open on Kaggle](https://img.shields.io/badge/Open%20on-Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/code) | Fast text generation, coding & Claude Code via the Anthropic Messages API |
+| **Qwen4-35B-A3B** (official) | [`∞_Qwen4_35B_A3B_Colab_Hoster.ipynb`](%E2%88%9E_Qwen4_35B_A3B_Colab_Hoster.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bhnandan313-pixel/Colab_Notebooks/blob/main/%E2%88%9E_Qwen4_35B_A3B_Colab_Hoster.ipynb) [![Open on Kaggle](https://img.shields.io/badge/Open%20on-Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/code) | Official 35B MoE (3B active) with native vision, MTP & 1M context |
+| **Qwen3.8-27B Vision** | [`∞_Qwen3_8_27_B__{vision}__model.ipynb`](%E2%88%9E_Qwen3_8_27_B__%7Bvision%7D__model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bhnandan313-pixel/Colab_Notebooks/blob/main/%E2%88%9E_Qwen3_8_27_B__%7Bvision%7D__model.ipynb) [![Open on Kaggle](https://img.shields.io/badge/Open%20on-Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/code) | Image & video understanding, multimodal chat (262K native / 1M YaRN context) |
+| **Muse-Glimmer-1.5-30B** | [`∞_Muse_Glimmer_1_5_30B__model.ipynb`](%E2%88%9E_Muse_Glimmer_1_5_30B__model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bhnandan313-pixel/Colab_Notebooks/blob/main/%E2%88%9E_Muse_Glimmer_1_5_30B__model.ipynb) [![Open on Kaggle](https://img.shields.io/badge/Open%20on-Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/code) | 30B dense multimodal model (image & video perception encoder) |
+| **Muse-Glimmer-1.5-30B-Uncensored** | [`∞_muse-glimmer-1-5-30b-uncensored-turnkey-kaggle.ipynb`](%E2%88%9E_muse-glimmer-1-5-30b-uncensored-turnkey-kaggle.ipynb) | [![Open on Kaggle](https://img.shields.io/badge/Open%20on-Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/code) | Free Kaggle GPU hosting — T4 x2 / P100, OpenAI API + Web Chat UI |
+
+> 🧪 **Colab** buttons open that exact notebook directly on [colab.research.google.com](https://colab.research.google.com/).
+> 🟦 **Kaggle** buttons open [kaggle.com/code](https://www.kaggle.com/code) directly — Kaggle has no GitHub deep-link like Colab, so download the row's `.ipynb` and import it there (see [Quick start — Kaggle](#-quick-start--kaggle-free) below).
 
 **Model weights (Hugging Face):**
 [`OBLITERATUS/Qwen4-35B-A3B-OBLITERATED`](https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED) ·
@@ -60,10 +63,10 @@ Run the **Qwen3.8-27B Vision**, **Qwen4-35B-A3B**, **Qwen4-35B-A3B-OBLITERATED**
 
 ## 🟦 Open on Kaggle
 
-[![Open Muse-Glimmer Uncensored on Kaggle](https://img.shields.io/badge/Open%20Muse--Glimmer--Uncensored%20on-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://github.com/bhnandan313-pixel/Colab_Notebooks/blob/main/%E2%88%9E_muse-glimmer-1-5-30b-uncensored-turnkey-kaggle.ipynb)
+[![Open on Kaggle](https://img.shields.io/badge/Open%20on-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/code)
 
-*The Kaggle button opens the Kaggle-ready `.ipynb` in this repo — download it and import it into
-Kaggle in 30 seconds (steps below). No paid plan needed.* 🆓
+*The Kaggle button opens [kaggle.com/code](https://www.kaggle.com/code) directly — download the
+Kaggle `.ipynb` from the table above and import it there in 30 seconds (steps below). No paid plan needed.* 🆓
 
 </div>
 
@@ -211,7 +214,7 @@ Add secrets in Colab's or Kaggle's Secrets panel (🔑 key icon in the left side
 &nbsp;
 [![Open in Colab](https://img.shields.io/badge/Open%20in-Google%20Colab-F9AB00?style=social&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/bhnandan313-pixel/Colab_Notebooks/blob/main/notebooks/Qwen4_35B_OBLITERATED_Colab_Hoster.ipynb)
 &nbsp;
-[![Open on Kaggle](https://img.shields.io/badge/Open%20on-Kaggle-20BEFF?style=social&logo=kaggle&logoColor=white)](https://github.com/bhnandan313-pixel/Colab_Notebooks/blob/main/%E2%88%9E_muse-glimmer-1-5-30b-uncensored-turnkey-kaggle.ipynb)
+[![Open on Kaggle](https://img.shields.io/badge/Open%20on-Kaggle-20BEFF?style=social&logo=kaggle&logoColor=white)](https://www.kaggle.com/code)
 
 *Made for Colab 🧪 and Kaggle 🟦 — happy hosting!* 🚀
 
